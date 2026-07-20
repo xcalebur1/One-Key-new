@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: #050505;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#game {
+
+    width: 800px;
+    height: 400px;
+    background: linear-gradient(#111, #222);
+    border: 3px solid cyan;
+    overflow: hidden;
+    position: relative;
+
+}
+
+
+h1 {
+
+    text-align: center;
+    color: cyan;
+    margin-top: 10px;
+
+}
+
+
+#score {
+
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    font-size: 25px;
+
+}
+
+
+
+#player {
+
+    width: 40px;
+    height: 40px;
+    background: cyan;
+    border-radius: 50%;
+
+    position: absolute;
+
+    left: 100px;
+    bottom: 40px;
+
+    box-shadow: 0 0 20px cyan;
+
+}
+
+
+
+#obstacle {
+
+    width: 40px;
+    height: 70px;
+
+    background: red;
+
+    position: absolute;
+
+    right: -50px;
+    bottom: 40px;
+
+    box-shadow: 0 0 15px red;
+
+}
+
+
+
+#message {
+
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 170px;
+
+    font-size: 25px;
+
+}
